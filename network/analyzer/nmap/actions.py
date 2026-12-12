@@ -16,7 +16,7 @@ def setup():
                          --with-ndiff \
                          --with-nping \
                          --with-ncat \
-                         --with-liblua")
+                         --with-liblua=included")
 
 def build():
     autotools.make()
