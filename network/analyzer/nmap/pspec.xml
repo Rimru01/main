@@ -19,6 +19,7 @@
             <Dependency>libpcap-devel</Dependency>
             <Dependency>openssl-devel</Dependency>
             <Dependency>zlib-devel</Dependency>
+            <Dependency>lua54-devel</Dependency>
             <Dependency>apr-devel</Dependency>
             <Dependency>python3-build</Dependency>
             <Dependency>python3-pygobject3-devel</Dependency>
@@ -38,6 +39,7 @@
             <Dependency>libpcap</Dependency>
             <Dependency>openssl</Dependency>
             <Dependency>libgcc</Dependency>
+            <Dependency>lua54</Dependency>
             <Dependency>zlib</Dependency>
             <Dependency>apr</Dependency>
         </RuntimeDependencies>
@@ -77,7 +79,7 @@
         <Update release="4">
             <Date>2026-12-12</Date>
             <Version>7.95</Version>
-            <Comment>Build with bundled Lua for Lua 5.5 compatibility.</Comment>
+            <Comment>rebuild</Comment>
             <Name>Pisi Linux Community</Name>
             <Email>admin@pisilinux.org</Email>
         </Update>
