@@ -2,7 +2,19 @@
 <PISI>
     <Source>
         <Name>tlp</Name>
-        <Summary xml:lang="tr">TLP - Linux Dizüstü Bilgisayar Pil Ömrünü Optimize Edin</Summary>
-        <Description xml:lang="tr">TLP, teknik detaylara derinlemesine dalmanıza gerek kalmadan dizüstü bilgisayarınızın pil ömrünü koruyan, zengin özelliklere sahip bir Linux aracıdır.</Description>
+        <Summary xml:lang="tr">TLP - Linux Dizüstü Bilgisayar Pil Ömrünü İyileştirin</Summary>
+        <Description xml:lang="tr">TLP, teknik ayrıntılara girmenize gerek kalmadan dizüstü bilgisayarların pil gücünden tasarruf etmesini sağlayan, özellik bakımından zengin bir Linux aracıdır.</Description>
     </Source>
+
+    <Package>
+        <Name>tlp-rdw</Name>
+        <Summary xml:lang="tr">TLP Radyo Aygıtı Sihirbazı</Summary>
+        <Description xml:lang="tr">TLP Radyo Aygıtı Sihirbazı, ağ ve yerleştirme (dock) olaylarına göre kablosuz aygıtları (Wi-Fi, Bluetooth, WWAN) otomatik olarak açıp kapatır.</Description>
+    </Package>
+
+    <Package>
+        <Name>tlp-pd</Name>
+        <Summary xml:lang="tr">TLP Profiller Arka Plan Hizmeti (D-Bus arayüzü)</Summary>
+        <Description xml:lang="tr">TLP Profiller Arka Plan Hizmeti, masaüstü ortamları için power-profiles-daemon ile uyumlu bir D-Bus arayüzü sağlar.</Description>
+    </Package>
 </PISI>
