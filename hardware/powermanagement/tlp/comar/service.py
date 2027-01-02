@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 from comar.service import *
+import os
 
 serviceType = "local"
 serviceDesc = _({
@@ -18,8 +19,12 @@ def start():
 
 @synchronized
 def stop():
-    run(f"{DAEMON} init stop")
+    stopService(command=DAEMON,
+                args="init stop",
+                donotify=True)
+
+def reload():
+    run("%s init force-reload" % DAEMON)
 
 def status():
-
-    return get_status()
+    return os.path.isdir("/run/tlp")
